@@ -2,9 +2,9 @@
 
 This module is a portable OpenTelemetry helper. Humans read [README.md](README.md).
 
-**Load:** [ai-copilots/skills/olly-ops/SKILL.md](ai-copilots/skills/olly-ops/SKILL.md)
+**Load:** [.agents/skills/olly-ops/SKILL.md](.agents/skills/olly-ops/SKILL.md)
 
-Wire with [ai-copilots/BOOTSTRAP.md](ai-copilots/BOOTSTRAP.md).
+Skills live in `.agents/skills/`. Cursor and Codex read that folder themselves, and Claude Code finds each skill through a link in `.claude/skills/`. A project that uses this module links them once with [.agents/BOOTSTRAP.md](.agents/BOOTSTRAP.md).
 
 ```bash
 go list -m -f '{{.Dir}}' github.com/behaviorengineering/olly

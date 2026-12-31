@@ -1,6 +1,6 @@
 # olly
 
-Agents: start at [AGENTS.md](AGENTS.md). Skills: [ai-copilots/](ai-copilots/).
+Agents: start at [AGENTS.md](AGENTS.md). Skills: [.agents/](.agents/).
 
 Portable OpenTelemetry helper for Behavior Engineering services.
 
